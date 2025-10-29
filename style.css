@@ -1,0 +1,627 @@
+/* General Body Styles */
+
+body {
+
+    font-family: 'Arial', sans-serif;
+
+    margin: 0;
+
+    line-height: 1.6;
+
+    background-color: #f4f4f4;
+
+    color: #333;
+
+    scroll-behavior: smooth;
+
+}
+
+.container {
+
+    width: 80%;
+
+    margin: auto;
+
+    overflow: hidden;
+
+    padding: 40px 0;
+
+}
+
+/* Header & Navigation */
+
+header {
+
+    background: #333;
+
+    color: #fff;
+
+    padding: 1rem 0;
+
+    position: fixed;
+
+    width: 100%;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+}
+
+header nav {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    width: 80%;
+
+    margin: auto;
+
+}
+
+.logo {
+
+    font-size: 1.8rem;
+
+    font-weight: bold;
+
+    color: #00bcd4; /* Accent color */
+
+}
+
+header nav ul {
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+    display: flex;
+
+}
+
+header nav ul li {
+
+    margin-left: 20px;
+
+}
+
+header nav ul li a {
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+
+}
+
+header nav ul li a:hover {
+
+    color: #00bcd4; /* Accent color on hover */
+
+}
+
+/* Hero Section */
+
+#hero {
+
+    background: url('https://via.placeholder.com/1500x800/00bcd4/ffffff?text=Deepak\'s+Portfolio+Background') no-repeat center center/cover;
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: #fff;
+
+    position: relative;
+
+    margin-top: 60px; /* To account for fixed header */
+
+}
+
+.hero-content {
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    padding: 40px 60px;
+
+    border-radius: 10px;
+
+    /* Added/Modified for image positioning */
+
+    display: flex;
+
+    flex-direction: column; /* Default to column for smaller screens */
+
+    align-items: center; /* Center horizontally */
+
+    gap: 20px; /* Space between elements */
+
+}
+
+#hero h1 {
+
+    font-size: 3.5rem;
+
+    margin-bottom: 15px;
+
+    color: #fff;
+
+}
+
+#hero p {
+
+    font-size: 1.5rem;
+
+    margin-bottom: 30px;
+
+}
+
+/* Profile Picture in Hero */
+
+.hero-profile-pic {
+
+    width: 150px; /* Adjust size as needed */
+
+    height: 150px;
+
+    border-radius: 50%; /* Makes it a circle */
+
+    object-fit: cover; /* Ensures image covers the area without distortion */
+
+    border: 3px solid #00bcd4; /* Accent border */
+
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.5); /* Glowing effect */
+
+}
+
+.btn {
+
+    display: inline-block;
+
+    background: #00bcd4; /* Accent color */
+
+    color: #fff;
+
+    padding: 12px 25px;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    transition: background 0.3s ease;
+
+}
+
+.btn:hover {
+
+    background: #0097a7; /* Darker accent color on hover */
+
+}
+
+/* Section Styling */
+
+section {
+
+    padding: 60px 0;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+section:last-of-type {
+
+    border-bottom: none;
+
+}
+
+h2 {
+
+    text-align: center;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 40px;
+
+    color: #333;
+
+    position: relative;
+
+}
+
+h2::after {
+
+    content: '';
+
+    position: absolute;
+
+    bottom: -10px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 80px;
+
+    height: 4px;
+
+    background-color: #00bcd4;
+
+    border-radius: 2px;
+
+}
+
+/* About Section */
+
+#about p {
+
+    font-size: 1.1rem;
+
+    max-width: 800px;
+
+    margin: 0 auto 20px auto;
+
+    text-align: center;
+
+}
+
+/* Skills Section */
+
+.skill-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+
+    gap: 20px;
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+.skill-item {
+
+    background: #fff;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.skill-item:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+/* Portfolio Section */
+
+.portfolio-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+}
+
+.portfolio-item {
+
+    background: #fff;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+    padding: 25px;
+
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.portfolio-item:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+.portfolio-item h3 {
+
+    color: #00bcd4;
+
+    margin-bottom: 10px;
+
+}
+
+.portfolio-item p {
+
+    margin-bottom: 20px;
+
+    font-size: 0.95rem;
+
+}
+
+.portfolio-item a {
+
+    color: #00bcd4;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+.portfolio-item a:hover {
+
+    text-decoration: underline;
+
+}
+
+/* Contact Section */
+
+#contact-form {
+
+    max-width: 600px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+#contact-form input[type="text"],
+
+#contact-form input[type="email"],
+
+#contact-form textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 5px;
+
+    font-size: 1rem;
+
+}
+
+#contact-form textarea {
+
+    resize: vertical;
+
+}
+
+#contact-form button {
+
+    align-self: flex-start;
+
+    cursor: pointer;
+
+}
+
+#form-messages {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+
+}
+
+#form-messages.success {
+
+    background-color: #d4edda;
+
+    color: #155724;
+
+    border-color: #c3e6cb;
+
+}
+
+#form-messages.error {
+
+    background-color: #f8d7da;
+
+    color: #721c24;
+
+    border-color: #f5c6cb;
+
+}
+
+.hidden {
+
+    display: none;
+
+}
+
+/* Footer */
+
+footer {
+
+    background: #333;
+
+    color: #fff;
+
+    text-align: center;
+
+    padding: 30px 0;
+
+    font-size: 0.9rem;
+
+}
+
+.social-links {
+
+    margin-top: 15px;
+
+}
+
+.social-links a {
+
+    color: #00bcd4;
+
+    text-decoration: none;
+
+    margin: 0 10px;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+
+}
+
+.social-links a:hover {
+
+    color: #fff;
+
+}
+
+/* Responsive Design */
+
+@media (min-width: 768px) {
+
+    .hero-content {
+
+        flex-direction: row; /* Align items horizontally on larger screens */
+
+        justify-content: center; /* Center horizontally */
+
+        gap: 40px; /* Space between text and image */
+
+        text-align: left; /* Adjust text alignment for the block */
+
+    }
+
+    /* Wrap text content for better alignment when image is next to it */
+
+    .hero-text-block { 
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        text-align: left;
+
+    }
+
+    #hero h1, #hero p, #hero .btn {
+
+        margin: 0; /* Remove default margins if needed */
+
+        text-align: left;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header nav {
+
+        flex-direction: column;
+
+    }
+
+    header nav ul {
+
+        margin-top: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    header nav ul li {
+
+        margin: 5px 10px;
+
+    }
+
+    .hero-content {
+
+        padding: 30px 40px;
+
+        flex-direction: column; /* Ensure column layout on small screens */
+
+    }
+
+    #hero h1 {
+
+        font-size: 2.5rem;
+
+    }
+
+    #hero p {
+
+        font-size: 1.2rem;
+
+    }
+
+    .container {
+
+        width: 90%;
+
+    }
+
+    h2 {
+
+        font-size: 2rem;
+
+    }
+
+    .portfolio-grid, .skill-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
